@@ -1,0 +1,4 @@
+# file: D:\BaiduNetdiskDownload\future111\src\playwright_mcp\dom_watcher.py
+# hypothesis_version: 6.148.8
+
+[30000, 'added', 'attribute', 'container_selector', 'filter_selector', 'new_value', 'old_value', 'removed', 'selector', 'text', 'timeout', 'timestamp', 'type', 'watch_attributes', 'watch_children', 'watch_text']

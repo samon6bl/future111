@@ -1,0 +1,329 @@
+# Implementation Plan: Visualization GUI
+
+## Overview
+
+基于 Marimo 框架实现量化回测可视化 GUI，采用模块化架构，分阶段实现数据加载、回测、因果分析和因子管理四大功能模块。
+
+## Tasks
+
+- [x] 1. 项目结构和基础设施搭建
+  - [x] 1.1 创建 GUI 目录结构和 __init__.py 文件
+    - 创建 src/gui/ 目录及子目录 (components, pages, services, utils)
+    - 创建各目录的 __init__.py 文件
+    - _Requirements: 13.1, 13.2_
+  - [x] 1.2 更新 pyproject.toml 添加 GUI 依赖
+    - 添加 marimo, plotly, altair 依赖
+    - 添加 gui 可选依赖组
+    - _Requirements: 13.4_
+  - [x] 1.3 创建应用配置模块
+    - 实现 AppConfig 数据类
+    - 实现配置加载和保存函数
+    - _Requirements: 11.6, 13.3_
+
+- [x] 2. 数据处理工具模块
+  - [x] 2.1 实现数据加载和验证函数
+    - 实现 CSV/Parquet 文件加载
+    - 实现列映射和数据验证
+    - 实现数据统计信息计算
+    - _Requirements: 1.1, 1.2, 1.3, 1.4_
+  - [ ]* 2.2 编写数据预览正确性属性测试
+    - **Property 1: 数据预览正确性**
+    - **Validates: Requirements 1.2**
+  - [ ]* 2.3 编写数据统计计算正确性属性测试
+    - **Property 2: 数据统计计算正确性**
+    - **Validates: Requirements 1.4**
+  - [x] 2.4 实现数据预处理函数
+    - 实现缺失值处理（填充/删除）
+    - 实现数据重采样
+    - _Requirements: 1.5_
+  - [ ]* 2.5 编写数据预处理正确性属性测试
+    - **Property 3: 数据预处理正确性**
+    - **Validates: Requirements 1.5**
+  - [x] 2.6 实现数据验证错误检测
+    - 实现格式错误检测
+    - 实现错误信息生成
+    - _Requirements: 1.6_
+  - [ ]* 2.7 编写数据验证错误检测属性测试
+    - **Property 4: 数据验证错误检测**
+    - **Validates: Requirements 1.6**
+
+- [ ] 3. Checkpoint - 数据处理模块完成
+  - 确保所有测试通过，如有问题请询问用户
+
+- [x] 4. 参数表单组件
+  - [x] 4.1 实现参数配置数据类
+    - 实现 ParamConfig, StrategyConfig, BacktestFormData
+    - 实现参数模式枚举 (SINGLE, LIST, RANGE)
+    - _Requirements: 2.1, 2.2_
+  - [x] 4.2 实现参数网格生成函数
+    - 实现三种模式的参数值生成
+    - 实现参数组合笛卡尔积
+    - _Requirements: 2.4_
+  - [ ]* 4.3 编写参数网格生成正确性属性测试
+    - **Property 6: 参数网格生成正确性**
+    - **Validates: Requirements 2.4**
+  - [x] 4.4 实现参数组合计数函数
+    - 实现组合数量计算
+    - _Requirements: 2.5_
+  - [ ]* 4.5 编写参数组合计数正确性属性测试
+    - **Property 7: 参数组合计数正确性**
+    - **Validates: Requirements 2.5**
+  - [x] 4.6 实现策略参数控件配置生成
+    - 根据策略配置生成 UI 控件配置
+    - _Requirements: 2.3_
+  - [ ]* 4.7 编写策略参数控件生成正确性属性测试
+    - **Property 5: 策略参数控件生成正确性**
+    - **Validates: Requirements 2.3**
+  - [x] 4.8 实现参数模板保存和加载
+    - 实现 JSON 序列化/反序列化
+    - _Requirements: 2.6_
+  - [ ]* 4.9 编写配置持久化一致性属性测试
+    - **Property 8: 配置持久化一致性（Round-trip）**
+    - **Validates: Requirements 2.6, 6.6, 11.6**
+
+- [x] 5. Checkpoint - 参数表单模块完成
+  - 确保所有测试通过，如有问题请询问用户
+
+- [x] 6. 图表组件
+  - [x] 6.1 实现净值曲线图函数
+    - 使用 Plotly 创建净值曲线
+    - 支持基准对比
+    - _Requirements: 4.3_
+  - [x] 6.2 实现参数热力图函数
+    - 使用 Plotly 创建热力图
+    - _Requirements: 4.4_
+  - [x] 6.3 实现 RankIC 时间序列图函数
+    - 创建带均值线的时间序列图
+    - _Requirements: 5.2_
+  - [x] 6.4 实现分布直方图函数
+    - 创建带统计信息的直方图
+    - _Requirements: 5.3, 8.3_
+  - [x] 6.5 实现因果网络图函数
+    - 使用 Plotly 创建网络图
+    - 实现节点大小和边粗细映射
+    - _Requirements: 7.1, 7.2_
+  - [x] 6.6 实现趋势图函数
+    - 创建指标随时间变化的趋势图
+    - _Requirements: 10.3_
+  - [ ]* 6.7 编写图表生成有效性属性测试
+    - **Property 11: 图表生成有效性**
+    - **Validates: Requirements 4.3, 4.4, 5.2, 5.3, 7.1, 8.2, 8.3, 10.3**
+  - [x] 6.8 实现多曲线对比图函数
+    - 支持多组数据叠加显示
+    - _Requirements: 5.4_
+  - [ ]* 6.9 编写多曲线对比图表正确性属性测试
+    - **Property 14: 多曲线对比图表正确性**
+    - **Validates: Requirements 5.4**
+  - [ ]* 6.10 编写因果网络视觉属性映射正确性属性测试
+    - **Property 16: 因果网络视觉属性映射正确性**
+    - **Validates: Requirements 7.2**
+
+- [x] 7. Checkpoint - 图表组件完成
+  - 确保所有测试通过，如有问题请询问用户
+
+- [x] 8. 结果表格组件
+  - [x] 8.1 实现表格数据转换函数
+    - DataFrame 到表格数据的转换
+    - 数值格式化
+    - _Requirements: 4.1_
+  - [ ]* 8.2 编写结果表格数据转换正确性属性测试
+    - **Property 9: 结果表格数据转换正确性**
+    - **Validates: Requirements 4.1**
+  - [x] 8.3 实现排序和筛选函数
+    - 实现多列排序
+    - 实现条件筛选
+    - _Requirements: 4.2, 10.2_
+  - [ ]* 8.4 编写数据筛选排序正确性属性测试
+    - **Property 10: 数据筛选排序正确性**
+    - **Validates: Requirements 4.2, 7.5, 9.2, 10.2**
+  - [x] 8.5 实现对比表格生成函数
+    - 生成两条记录的指标对比
+    - _Requirements: 10.4_
+  - [ ]* 8.6 编写记录对比表格生成正确性属性测试
+    - **Property 23: 记录对比表格生成正确性**
+    - **Validates: Requirements 10.4**
+
+- [x] 9. 数据导出模块
+  - [x] 9.1 实现 CSV/JSON/Parquet 导出函数
+    - 实现多格式导出
+    - _Requirements: 4.5, 11.1, 11.3_
+  - [x] 9.2 实现导入函数和模式处理
+    - 实现替换、合并、跳过重复三种模式
+    - _Requirements: 11.2_
+  - [ ]* 9.3 编写数据导出一致性属性测试
+    - **Property 12: 数据导出一致性（Round-trip）**
+    - **Validates: Requirements 4.5, 8.4, 11.1, 11.3, 11.4**
+  - [ ]* 9.4 编写导入模式处理正确性属性测试
+    - **Property 24: 导入模式处理正确性**
+    - **Validates: Requirements 11.2**
+
+- [ ] 10. Checkpoint - 通用组件完成
+  - 确保所有测试通过，如有问题请询问用户
+
+- [ ] 11. 回测服务层
+  - [x] 11.1 实现 BacktestService 类
+    - 封装 vbt_backtest 模块调用
+    - 实现进度回调
+    - 实现取消功能
+    - _Requirements: 3.1, 3.2, 3.5_
+  - [x] 11.2 实现内置策略注册
+    - 注册均线交叉、RSI、布林带等策略
+    - _Requirements: 2.2_
+  - [x] 11.3 实现 RankIC 指标提取
+    - 从回测结果提取 RankIC 指标
+    - _Requirements: 5.1_
+  - [ ]* 11.4 编写 RankIC 指标提取正确性属性测试
+    - **Property 13: RankIC 指标提取正确性**
+    - **Validates: Requirements 5.1**
+
+- [x] 12. 因果分析服务层
+  - [x] 12.1 实现 CausalService 类
+    - 封装 vbt_backtest.causal 模块调用
+    - 实现进度回调
+    - _Requirements: 6.3, 6.4_
+  - [x] 12.2 实现因果分析摘要生成
+    - 生成因果边统计摘要
+    - _Requirements: 6.5_
+  - [ ]* 12.3 编写因果分析摘要生成正确性属性测试
+    - **Property 15: 因果分析摘要生成正确性**
+    - **Validates: Requirements 6.5**
+  - [x] 12.4 实现相关性计算函数
+    - 计算 Alpha 因子与目标的相关性
+    - _Requirements: 8.1_
+  - [ ]* 12.5 编写相关性计算正确性属性测试
+    - **Property 17: 相关性计算正确性**
+    - **Validates: Requirements 8.1**
+  - [x] 12.6 实现稳定边筛选函数
+    - 筛选稳定的因果关系
+    - _Requirements: 7.5_
+
+- [x] 13. 因子管理服务层
+  - [x] 13.1 实现 FactorService 类
+    - 封装 factor_management 模块调用
+    - _Requirements: 9.1, 9.3, 9.4, 9.5_
+  - [x] 13.2 实现因子列表查询和筛选
+    - 支持分类、状态、关键词筛选
+    - _Requirements: 9.2_
+  - [ ]* 13.3 编写因子列表渲染正确性属性测试
+    - **Property 18: 因子列表渲染正确性**
+    - **Validates: Requirements 9.1**
+  - [ ]* 13.4 编写因子详情获取正确性属性测试
+    - **Property 19: 因子详情获取正确性**
+    - **Validates: Requirements 9.3**
+  - [ ]* 13.5 编写实体 CRUD 一致性属性测试
+    - **Property 20: 实体 CRUD 一致性**
+    - **Validates: Requirements 9.4, 9.5**
+  - [x] 13.6 实现批量操作函数
+    - 批量删除、批量移动分类
+    - _Requirements: 9.6_
+  - [ ]* 13.7 编写批量操作正确性属性测试
+    - **Property 21: 批量操作正确性**
+    - **Validates: Requirements 9.6**
+  - [x] 13.8 实现回测历史查询
+    - 按因子 ID 查询回测记录
+    - _Requirements: 10.1_
+  - [ ]* 13.9 编写回测历史查询正确性属性测试
+    - **Property 22: 回测历史查询正确性**
+    - **Validates: Requirements 10.1**
+
+- [ ] 14. Checkpoint - 服务层完成
+  - 确保所有测试通过，如有问题请询问用户
+
+- [x] 15. Marimo 数据加载组件
+  - [x] 15.1 实现数据加载 UI 组件
+    - 使用 mo.ui.file 实现文件上传
+    - 使用 mo.ui.text 实现路径输入
+    - 使用 mo.ui.dropdown 实现示例数据选择
+    - _Requirements: 1.1_
+  - [x] 15.2 实现列映射 UI 组件
+    - 使用 mo.ui.dropdown 实现列选择
+    - _Requirements: 1.3_
+  - [x] 15.3 实现数据预览和统计展示
+    - 使用 mo.ui.table 显示预览
+    - 使用 mo.stat 显示统计信息
+    - _Requirements: 1.2, 1.4_
+
+- [x] 16. Marimo 回测页面
+  - [x] 16.1 实现回测参数表单 UI
+    - 使用 mo.ui.number, mo.ui.slider, mo.ui.dropdown 等
+    - 实现动态参数控件生成
+    - _Requirements: 2.1, 2.2, 2.3, 2.4, 2.5_
+  - [x] 16.2 实现回测执行和进度显示
+    - 使用 mo.ui.button 触发回测
+    - 使用 mo.status.progress 显示进度
+    - _Requirements: 3.1, 3.2, 3.3, 3.4, 3.5_
+  - [x] 16.3 实现回测结果展示
+    - 集成结果表格组件
+    - 集成图表组件（净值曲线、热力图）
+    - _Requirements: 4.1, 4.2, 4.3, 4.4, 4.5_
+  - [x] 16.4 实现 RankIC 展示
+    - 集成 RankIC 图表组件
+    - _Requirements: 5.1, 5.2, 5.3, 5.4_
+
+- [x] 17. Marimo 因果分析页面
+  - [x] 17.1 实现因果分析数据加载 UI
+    - 复用数据加载组件
+    - 实现变量选择 UI
+    - _Requirements: 6.1, 6.2_
+  - [x] 17.2 实现因果分析参数配置 UI
+    - 使用 mo.ui.number, mo.ui.slider 配置参数
+    - _Requirements: 6.3_
+  - [x] 17.3 实现因果分析执行和结果展示
+    - 集成因果网络图组件
+    - 显示因果关系摘要
+    - _Requirements: 6.4, 6.5, 7.1, 7.2, 7.3, 7.4, 7.5_
+  - [x] 17.4 实现 Alpha 因子展示
+    - 集成 Alpha 因子图表
+    - 显示相关性指标
+    - _Requirements: 8.1, 8.2, 8.3, 8.4_
+
+- [x] 18. Marimo 因子管理页面
+  - [x] 18.1 实现因子列表 UI
+    - 使用 mo.ui.table 显示因子列表
+    - 实现筛选和搜索 UI
+    - _Requirements: 9.1, 9.2_
+  - [x] 18.2 实现因子详情 UI
+    - 显示因子属性
+    - 显示回测历史
+    - _Requirements: 9.3, 10.1, 10.2, 10.3, 10.4_
+  - [x] 18.3 实现因子 CRUD UI
+    - 使用 mo.ui.form 实现创建/编辑表单
+    - 实现删除确认
+    - _Requirements: 9.4_
+  - [x] 18.4 实现分类管理 UI
+    - 显示分类树
+    - 实现分类 CRUD
+    - _Requirements: 9.5_
+  - [x] 18.5 实现批量操作 UI
+    - 实现多选和批量操作按钮
+    - _Requirements: 9.6_
+  - [x] 18.6 实现导入导出 UI
+    - 使用 mo.ui.file 实现导入
+    - 使用 mo.download 实现导出
+    - _Requirements: 11.1, 11.2, 11.3, 11.4, 11.5_
+
+- [x] 19. Marimo 主应用和导航
+  - [x] 19.1 实现主应用入口 (app.py)
+    - 使用 mo.ui.tabs 实现顶部导航
+    - 集成三个页面模块
+    - _Requirements: 12.1_
+  - [x] 19.2 实现侧边栏和全局状态
+    - 使用 mo.sidebar 显示全局配置
+    - 实现应用状态管理
+    - _Requirements: 12.2, 12.3_
+  - [x] 19.3 实现应用启动配置
+    - 支持端口和主机配置
+    - 实现数据库自动检测
+    - _Requirements: 13.3, 13.5_
+
+- [ ] 20. Final Checkpoint - 全部功能完成
+  - 确保所有测试通过
+  - 验证应用可以正常启动和运行
+  - 如有问题请询问用户
+
+## Notes
+
+- 任务标记 `*` 的为可选测试任务，可跳过以加快 MVP 开发
+- 每个 Checkpoint 后应确保当前阶段功能完整可用
+- 属性测试使用 hypothesis 库，每个测试至少运行 100 次迭代
+- UI 组件开发时应先在 marimo edit 模式下调试

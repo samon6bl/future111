@@ -1,0 +1,4 @@
+# file: D:\BaiduNetdiskDownload\future111\src\llm_gateway\routers\health.py
+# hypothesis_version: 6.148.8
+
+[0.0, 1.0, 100, '/health', '/health/live', '/health/ready', '/metrics', '/metrics/prometheus', '0.1.0', 'Health', 'No healthy backends', 'active_connections', 'degraded', 'error_rate', 'healthy', 'llm_service', 'not_ready', 'ok', 'ready', 'reason', 'requests_failed', 'requests_success', 'requests_total', 'start_time', 'status', 'unhealthy', 'unknown', 'version']

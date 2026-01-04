@@ -1,0 +1,4 @@
+# file: D:\BaiduNetdiskDownload\future111\src\llm_gateway\run.py
+# hypothesis_version: 6.148.8
+
+[8000, '--config', '--host', '--log-level', '--port', '--reload', '--version', '--workers', '-c', '-v', '-w', '.llm_gateway', '0.0.0.0', 'LLM_GATEWAY_CONFIG', '__main__', 'config.yaml', 'config.yml', 'config_path', 'critical', 'debug', 'error', 'info', 'store_true', 'version', 'warning', '启用热重载（开发模式）', '工作进程数 (default: 1)', '日志级别 (default: info)', '监听端口 (default: 8000)', '配置文件路径']

@@ -1,0 +1,4 @@
+# file: D:\BaiduNetdiskDownload\future111\src\vbt_backtest\causal\network.py
+# hypothesis_version: 6.148.8
+
+[0.0, 0.5, 0.6, 0.8, 150, 300, '->', 'Agg', 'Arial', 'DejaVu Sans', 'SimHei', 'arc3,rad=0.1', 'avg_lag', 'avg_strength', 'axes.unicode_minus', 'bold', 'density', 'edge_count', 'font.sans-serif', 'lag', 'node_count', 'off', 'png', 'strength', 'tight', 'utf-8', '期货因果网络']

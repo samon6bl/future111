@@ -1,0 +1,4 @@
+# file: D:\BaiduNetdiskDownload\future111\src\llm_chat\models.py
+# hypothesis_version: 6.148.8
+
+[0.7, 4096, '# 对话记录', '---', '.', '.markdown', '.md', 'API Key 不能为空', 'Base URL 不能为空', 'args', 'arguments', 'assistant', 'autoApprove', 'command', 'completed', 'content', 'description', 'disabled', 'env', 'function', 'gpt-4', 'id', 'name', 'parameters', 'reading', 'role', 'system', 'tool', 'tool_call_id', 'tool_calls', 'type', 'unread', 'user', 'wishlist', '最大 token 数必须大于 0', '模型名称不能为空', '温度参数必须在 0-2 之间']

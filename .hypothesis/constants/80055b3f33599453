@@ -1,0 +1,4 @@
+# file: C:\Users\Administrator\future\src\vbt_backtest\multi_timeframe\guard.py
+# hypothesis_version: 6.148.8
+
+['accessed_time', 'bar', 'current_time', 'data_type', 'message', 'timeframe']

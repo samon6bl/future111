@@ -1,0 +1,4 @@
+# file: C:\Users\Administrator\future\src\vbt_backtest\data.py
+# hypothesis_version: 6.148.8
+
+['PriceData', 'close', 'high', 'low', 'open', 'pending', 'volume']

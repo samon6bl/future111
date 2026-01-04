@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find:*)",
+      "WebSearch",
+      "Bash(.venvScriptspython.exe:*)",
+      "Bash(echo:*)",
+      "Bash(uv run marimo check:*)",
+      "Bash(uv run pytest:*)",
+      "Bash(uv run python:*)",
+      "Bash(uv run marimo run:*)",
+      "Bash(ls:*)",
+      "Bash(dir:*)",
+      "Bash(powershell -Command:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

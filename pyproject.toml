@@ -1,0 +1,83 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vbt-backtest"
+version = "0.1.0"
+description = "VectorBT-based quantitative backtesting framework with parallel parameter grid search, RankIC evaluation, and PCMCI causal analysis"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [
+    {name = "Quantitative Research Team"}
+]
+dependencies = [
+    "vectorbt>=0.26.0",
+    "pandas>=1.5.0",
+    "numpy>=1.23.0",
+    "scipy>=1.9.0",
+    "tqdm>=4.64.0",
+    "httpx>=0.24.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+    "pytest-cov>=4.0.0",
+    "hypothesis>=6.0.0",
+]
+ai = [
+    "pdf2image>=1.16.0",
+]
+causal = [
+    "tigramite>=5.2.0",
+    "statsmodels>=0.14.0",
+    "networkx>=3.0",
+    "matplotlib>=3.7.0",
+]
+gui = [
+    "marimo>=0.9.0",
+    "plotly>=5.18.0",
+    "altair>=5.2.0",
+]
+gateway = [
+    "litellm>=1.0.0",
+    "fastapi>=0.100.0",
+    "uvicorn>=0.23.0",
+    "httpx[socks]>=0.24.0",
+    "pyyaml>=6.0.0",
+    "bcrypt>=4.0.0",
+    "pydantic>=2.0.0",
+]
+playwright_mcp = [
+    "fastmcp>=0.1.0",
+    "playwright>=1.40.0",
+    "camoufox>=0.3.0",
+    "httpx>=0.24.0",
+    "jinja2>=3.1.0",
+]
+
+[project.scripts]
+llm-gateway = "llm_gateway.run:main"
+playwright-mcp = "playwright_mcp.run:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+python_functions = ["test_*"]
+addopts = "-v"
+
+[tool.coverage.run]
+source = ["src/vbt_backtest", "src/factor_management"]
+omit = ["*/__pycache__/*", "*/tests/*"]
+
+[tool.coverage.report]
+exclude_lines = [
+    "pragma: no cover",
+    "if TYPE_CHECKING:",
+    "raise NotImplementedError",
+]

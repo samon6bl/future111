@@ -1,0 +1,4 @@
+# file: D:\BaiduNetdiskDownload\future111\src\factor_management\storage\database.py
+# hypothesis_version: 6.148.8
+
+[':memory:', 'DatabaseManager', 'PRAGMA user_version']

@@ -1,0 +1,4 @@
+# file: D:\BaiduNetdiskDownload\future111\src\playwright_mcp\output_transformer.py
+# hypothesis_version: 6.148.8
+
+[30.0, 200, 300, 1000, ' |', ' | ', '---', 'Content-Type', 'application/json', 'assistant', 'chat.completion', 'choices', 'completion_tokens', 'content', 'created', 'data', 'embedding', 'end_turn', 'finish_reason', 'gpt-4', 'id', 'index', 'input_tokens', 'list', 'message', 'model', 'object', 'output_tokens', 'prompt_tokens', 'role', 'stop', 'stop_reason', 'stop_sequence', 'success', 'text', 'text/csv', 'text/markdown', 'total_tokens', 'type', 'usage', 'value', 'webhook_error', 'webhook_response', 'webhook_status', '| ']

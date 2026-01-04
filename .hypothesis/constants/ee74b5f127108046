@@ -1,0 +1,4 @@
+# file: D:\BaiduNetdiskDownload\future111\src\llm_gateway\routers\anthropic.py
+# hypothesis_version: 6.148.8
+
+[400, 401, 429, 500, 502, 1000, '/messages', '/v1', 'Anthropic', 'Cache-Control', 'Connection', 'X-Accel-Buffering', 'api_error', 'authentication_error', 'backend_error', 'error', 'keep-alive', 'message', 'model', 'no', 'no-cache', 'proxy_error', 'rate_limiter', 'text/event-stream', 'type', 'usage_tracker']

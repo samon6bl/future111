@@ -1,0 +1,4 @@
+# file: C:\Users\Administrator\future\src\factor_management\storage\repositories.py
+# hypothesis_version: 6.148.8
+
+[0.0, 'categories', 'category_id', 'children', 'created_at', 'created_at <= ?', 'created_at >= ?', 'data_requirements', 'description', 'factor_id', 'factor_id = ?', 'formula', 'id', 'max_drawdown', 'max_drawdown <= ?', 'metadata', 'name', 'notes', 'parameters', 'params', 'parent_id', 'positive_ratio', 'rank_ic_ir', 'rank_ic_mean', 'rank_ic_mean <= ?', 'rank_ic_mean >= ?', 'rank_ic_std', 'sharpe_ratio', 'sharpe_ratio <= ?', 'sharpe_ratio >= ?', 'status', 'tags', 'total_return', 'total_return >= ?', 'trade_count', 'updated_at', 'win_rate']

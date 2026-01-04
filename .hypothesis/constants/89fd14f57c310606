@@ -1,0 +1,4 @@
+# file: D:\BaiduNetdiskDownload\future111\src\llm_gateway\middleware\auth.py
+# hypothesis_version: 6.148.8
+
+[401, 403, '*', '/', '/docs', '/health', '/metrics', '/openapi.json', 'Authorization', 'Bearer ', 'X-API-Key', 'api_key_disabled', 'api_key_info', 'authentication_error', 'code', 'error', 'invalid_api_key', 'message', 'missing_api_key', 'permission_denied', 'type']

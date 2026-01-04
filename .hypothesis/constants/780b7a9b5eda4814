@@ -1,0 +1,4 @@
+# file: C:\Users\Administrator\future\src\vbt_backtest\aggregator.py
+# hypothesis_version: 6.148.8
+
+['csv', 'max_drawdown', 'parquet', 'rank_ic_ir', 'rank_ic_mean', 'rank_ic_std', 'sharpe_ratio', 'total_return', 'trade_count', 'win_rate']

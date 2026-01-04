@@ -1,0 +1,4 @@
+# file: D:\BaiduNetdiskDownload\future111\src\factor_management\managers\backtest_manager.py
+# hypothesis_version: 6.148.8
+
+[0.0, 'CausalAnalysisResult', 'causal_edge_count', 'created_at', 'csv', 'factor_id', 'id', 'json', 'max_drawdown', 'notes', 'params', 'positive_ratio', 'rank_ic_ir', 'rank_ic_mean', 'rank_ic_std', 'sharpe_ratio', 'tags', 'total_return', 'trade_count', 'win_rate']

@@ -1,0 +1,4 @@
+# file: D:\BaiduNetdiskDownload\future111\src\llm_gateway\usage.py
+# hypothesis_version: 6.148.8
+
+[0.0, ' AND api_key_id = ?', ' AND model = ?', ' AND success = 1', '%Y-%m', '%Y-%m-%d', '%Y-%m-%d %H:00:00', '%Y-W%W', 'api_key', 'api_key_id', 'avg_latency_ms', 'by_api_key', 'by_model', 'count', 'date', 'day', 'end_date', 'error_message', 'failed_requests', 'false', 'hour', 'id', 'input_tokens', 'latency_ms', 'max_latency_ms', 'min_latency_ms', 'model', 'month', 'output_tokens', 'query', 'records', 'start_date', 'success', 'success_only', 'successful_requests', 'summary', 'time_period', 'timestamp', 'total_input_tokens', 'total_output_tokens', 'total_requests', 'total_tokens', 'true', 'week']

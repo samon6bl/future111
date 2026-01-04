@@ -1,0 +1,4 @@
+# file: C:\Users\Administrator\future\src\vbt_backtest\multi_timeframe\synchronizer.py
+# hypothesis_version: 6.148.8
+
+['多周期数据没有公共时间范围', '数据字典不能为空']

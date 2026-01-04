@@ -1,0 +1,4 @@
+# file: C:\Users\Administrator\future\src\factor_management\managers\document_manager.py
+# hypothesis_version: 6.148.8
+
+['.bmp', '.gif', '.jpeg', '.jpg', '.markdown', '.md', '.pdf', '.png', '.webp', 'documents', 'image', 'markdown', 'pdf', 'r', 'utf-8', 'w']

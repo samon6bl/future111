@@ -1,0 +1,4 @@
+# file: D:\BaiduNetdiskDownload\future111\src\vbt_backtest\causal\analyzer.py
+# hypothesis_version: 6.148.8
+
+[0.0, 0.3, 0.5, 0.8, 100, 120, 128, 192, 200, 240, 500, '15min', '1H', '1min', '30min', '5min', 'alpha_correlation', 'close', 'close_return', 'daily', 'data_period', 'frequency_threshold', 'has_alpha_factor', 'key_causes', 'max_lag', 'min_lag', 'min_window_count', 'pcmci_config', 'significance_level', 'stability_config', 'stability_score', 'stable_edges_count', 'target_col', 'target_edges_count', 'tick_500ms', 'var_names', 'window_sizes', '输入数据不能为空']

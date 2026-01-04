@@ -1,0 +1,4 @@
+# file: D:\BaiduNetdiskDownload\future111\src\llm_gateway\errors.py
+# hypothesis_version: 6.148.8
+
+[400, 401, 403, 404, 429, 500, 502, 503, 504, '/chat/completions', '/messages', 'API key is required', 'Invalid API key', 'Rate limit exceeded', 'Request timed out', 'Retry-After', 'Token limit exceeded', 'all_backends_failed', 'api_error', 'authentication_error', 'backend', 'backend_error', 'backend_timeout', 'backend_unavailable', 'code', 'disabled_api_key', 'error', 'expired_api_key', 'failed_backends', 'internal_error', 'invalid_api_key', 'invalid_model', 'invalid_parameter', 'invalid_request', 'message', 'missing_api_key', 'model', 'model_not_found', 'not_found_error', 'overloaded_error', 'param', 'permission_error', 'proxy_error', 'proxy_timeout', 'proxy_url', 'rate_limit_error', 'rate_limit_exceeded', 'server_error', 'service_unavailable', 'timeout', 'timeout_error', 'token_limit_exceeded', 'type']

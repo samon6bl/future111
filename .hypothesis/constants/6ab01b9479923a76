@@ -1,0 +1,4 @@
+# file: D:\BaiduNetdiskDownload\future111\src\llm_chat\services\llm_service.py
+# hypothesis_version: 6.148.8
+
+[10.0, 60.0, 200, '/', 'Authorization', 'Content-Type', 'OPENAI_API_KEY', 'OPENAI_BASE_URL', 'OPENAI_MODEL', 'POST', '[DONE]', 'application/json', 'arguments', 'auto', 'choices', 'content', 'data: ', 'delta', 'error', 'finish_reason', 'function', 'gpt-4', 'id', 'max_tokens', 'message', 'messages', 'model', 'name', 'role', 'stream', 'system', 'temperature', 'tool_calls', 'tool_choice', 'tools', '{}', '工具执行失败', '未知错误', '达到最大工具调用轮数限制']

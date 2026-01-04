@@ -1,0 +1,4 @@
+# file: D:\BaiduNetdiskDownload\future111\src\vbt_backtest\causal\dynotears_analyzer.py
+# hypothesis_version: 6.148.8
+
+[0.0, 1e-10, 0.001, 0.25, 0.5, 1.0, 100, 1024, 'cpu', 'cuda', 'dynotears', 'torch.Tensor']

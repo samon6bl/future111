@@ -1,0 +1,4 @@
+# file: D:\BaiduNetdiskDownload\future111\src\playwright_mcp\nlp_selector.py
+# hypothesis_version: 6.148.8
+
+[0.0, 0.1, 1.0, 30.0, 100, 2000, 50000, '*', '/', '/*', '/\\d+', 'Content-Type', 'SelectorVersion', '[^/]+', '\\{[\\s\\S]*\\}', 'application/json', 'cache_id', 'candidates', 'choices', 'confidence', 'content', 'created_at', 'css', 'deepseek-chat', 'description', 'fail_count', 'id', 'max_tokens', 'message', 'messages', 'model', 'nlp_description', 'role', 'selector', 'selector_type', 'success_count', 'system', 'temperature', 'updated_at', 'url_pattern', 'user', 'version']

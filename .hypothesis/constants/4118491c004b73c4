@@ -1,0 +1,4 @@
+# file: C:\Users\Administrator\future\src\factor_management\models\entities.py
+# hypothesis_version: 6.148.8
+
+[0.0, 'Uncategorized', 'active', 'archived', 'deprecated', 'draft', 'uncategorized']

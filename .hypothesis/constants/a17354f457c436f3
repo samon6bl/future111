@@ -1,0 +1,4 @@
+# file: D:\BaiduNetdiskDownload\future111\src\llm_gateway\llm_service.py
+# hypothesis_version: 6.148.8
+
+[0.0, 60.0, 200, 1000, 4096, '2023-06-01', 'Authorization', 'Content-Type', 'LLMService', 'POST', 'Unknown error', '[DONE]', 'anthropic', 'anthropic-version', 'application/json', 'assistant', 'azure', 'chat/completions', 'choices', 'completion_tokens', 'completions', 'content', 'content_block', 'created', 'data: ', 'datetime', 'deepseek', 'delta', 'error', 'event: ', 'finish_reason', 'function_call', 'id', 'index', 'input', 'input_tokens', 'logprobs', 'message', 'messages', 'model', 'name', 'openai', 'output_tokens', 'prompt_tokens', 'role', 'source', 'stop', 'stop_reason', 'stop_sequence', 'stream', 'system', 'system_fingerprint', 'text', 'tool_calls', 'tool_use_id', 'total_tokens', 'type', 'unknown', 'usage', 'user', 'x-api-key']

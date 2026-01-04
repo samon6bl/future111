@@ -1,0 +1,4 @@
+# file: D:\BaiduNetdiskDownload\future111\src\playwright_mcp\data_extractor.py
+# hypothesis_version: 6.148.8
+
+[0.1, 200, 1000, 50000, 'Content-Type', 'Data is null', 'FieldConfig', 'application/json', 'array', 'attribute', 'boolean', 'choices', 'content', 'deepseek-chat', 'default', 'disabled', 'html', 'integer', 'items', 'max_pages', 'message', 'messages', 'model', 'multiple', 'next_selector', 'number', 'object', 'properties', 'required', 'role', 'selector', 'stop_selector', 'string', 'system', 'table', 'tbody tr', 'td', 'temperature', 'text', 'thead th, thead td', 'type', 'user', 'wait_time']

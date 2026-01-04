@@ -1,0 +1,4 @@
+# file: D:\BaiduNetdiskDownload\future111\src\playwright_mcp\automation.py
+# hypothesis_version: 6.148.8
+
+[0.05, 0.1, 0.15, 0.5, 300, 1000, 5000, 30000, '+', 'Alt', 'ArrowDown', 'ArrowLeft', 'ArrowRight', 'ArrowUp', 'Backspace', 'Control', 'Control+a', 'Delete', 'End', 'Enter', 'Escape', 'Home', 'Meta', 'PageDown', 'PageUp', 'Shift', 'Tab', 'down', 'jpeg', 'left', 'networkidle', 'png', 'right', 'up', 'utf-8', 'visible']

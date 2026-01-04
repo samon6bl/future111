@@ -1,0 +1,4 @@
+# file: D:\BaiduNetdiskDownload\future111\src\vbt_backtest\causal\aggregator.py
+# hypothesis_version: 6.148.8
+
+['close', 'datetime', 'ffill', 'first', 'high', 'last', 'low', 'max', 'min', 'open', 'open_interest', 'price', 'turnover', 'volume']

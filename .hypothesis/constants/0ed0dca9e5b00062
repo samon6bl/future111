@@ -1,0 +1,4 @@
+# file: D:\BaiduNetdiskDownload\future111\src\llm_gateway\routers\admin.py
+# hypothesis_version: 6.148.8
+
+[400, 401, 403, 404, 500, 10000, 100000, 1000000, '*', '+00:00', '/admin', '/keys', '/keys/{key_id}', '/usage', '/usage/export', 'Admin', 'Z', 'admin', 'code', 'csv', 'day', 'error', 'internal_error', 'json', 'key_not_found', 'message', 'model', 'permission_denied', 'requests_per_day', 'requests_per_minute', 'server_error', 'tokens_per_day', 'tokens_per_minute', 'type', 'usage_tracker', '导出格式 (json/csv)', '开始日期 (ISO 格式)', '按 API 密钥 ID 过滤', '按模型过滤', '是否包含已禁用的密钥', '查询最近 N 天（如果未指定日期）', '结束日期 (ISO 格式)']

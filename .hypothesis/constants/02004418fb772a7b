@@ -1,0 +1,4 @@
+# file: C:\Users\Administrator\future\src\factor_management\models\extraction.py
+# hypothesis_version: 6.148.8
+
+[0.0, 0.1, 4096, 'deepseek-chat', 'deepseek-vision', 'fundamental', 'momentum', 'name', 'other', 'sentiment', 'technical', 'value']

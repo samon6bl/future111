@@ -1,0 +1,4 @@
+# file: C:\Users\Administrator\future\src\factor_management\storage\repositories.py
+# hypothesis_version: 6.148.8
+
+['categories', 'category_id', 'children', 'created_at', 'data_requirements', 'description', 'formula', 'id', 'metadata', 'name', 'parameters', 'parent_id', 'status', 'updated_at']

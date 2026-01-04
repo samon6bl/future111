@@ -1,0 +1,4 @@
+# file: D:\BaiduNetdiskDownload\future111\src\playwright_mcp\__init__.py
+# hypothesis_version: 6.148.8
+
+['ActionConfig', 'ActionResult', 'ActionType', 'BrowserInstance', 'BrowserPoolConfig', 'BrowserStatus', 'CaptchaChallenge', 'CaptchaSolution', 'CaptchaSolverConfig', 'CaptchaType', 'Cookie', 'DOMChange', 'DOMChangeType', 'DatabaseManager', 'ErrorCode', 'ExecutionLog', 'ExecutionStatus', 'ExtractedData', 'ExtractionSchema', 'Fingerprint', 'MCPResponse', 'MCPServerConfig', 'NLPSelectorConfig', 'OutputConfig', 'SelectorCache', 'SelectorCandidate', 'Session', 'StepType', 'Task', 'TaskOutputType', 'TaskResult', 'TaskStatus', 'TaskStep', 'WatchConfig']

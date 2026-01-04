@@ -1,0 +1,4 @@
+# file: C:\Users\Administrator\future\src\factor_management\system.py
+# hypothesis_version: 6.148.8
+
+[0.0, '.pdf', 'BacktestResult', 'avg_sharpe_ratio', 'avg_total_return', 'best_sharpe_ratio', 'category_suggestion', 'csv', 'documents', 'expected_performance', 'factor', 'latest_backtest', 'merge', 'total_backtests']

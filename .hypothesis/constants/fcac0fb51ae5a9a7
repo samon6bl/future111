@@ -1,0 +1,4 @@
+# file: D:\BaiduNetdiskDownload\future111\src\playwright_mcp\mouse_mover.py
+# hypothesis_version: 6.148.8
+
+[0.0, 0.005, 0.015, 0.2, 0.3, 0.4, 0.6, 0.8, 1.0, 'height', 'width', 'x', 'y']

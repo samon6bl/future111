@@ -1,0 +1,4 @@
+# file: C:\Users\Administrator\future\src\factor_management\ai\llm_parser.py
+# hypothesis_version: 6.148.8
+
+['$schema', 'Authorization', 'Content-Type', 'additionalProperties', 'application/json', 'array', 'assistant', 'category_suggestion', 'choices', 'content', 'data_requirements', 'description', 'enum', 'expected_performance', 'formula', 'fundamental', 'items', 'json_object', 'max_tokens', 'message', 'messages', 'model', 'momentum', 'name', 'object', 'other', 'parameters', 'properties', 'required', 'response_format', 'role', 'sentiment', 'string', 'system', 'technical', 'temperature', 'type', 'user', 'value', '因子参数', '因子名称', '因子描述', '因子计算公式', '建议分类', '数据需求列表', '预期表现描述']

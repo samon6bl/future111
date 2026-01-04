@@ -1,0 +1,4 @@
+# file: C:\Users\Administrator\future\src\vbt_backtest\multi_timeframe\aligner.py
+# hypothesis_version: 6.148.8
+
+[0.0, 1440, 'close', 'high', 'low', 'open', 'volume']

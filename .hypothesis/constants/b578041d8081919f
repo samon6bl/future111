@@ -1,0 +1,4 @@
+# file: D:\BaiduNetdiskDownload\future111\src\vbt_backtest\causal\models.py
+# hypothesis_version: 6.148.8
+
+[0.0, 0.05, 0.8, 1.5, 5.0, 3000, '# 期货因果分析报告', '## 交易建议', '## 因果网络图', '## 基本信息', '## 滞后结构', '## 稳定因果关系', '## 稳定性指标', '*暂无交易建议*', '*未发现稳定因果关系*', ', ', '15min', '1D', '1H', '1h', '1min', '30min', '500ms', '5min', 'PCMCIConfig', 'PriceData', 'alpha_correlation', 'avg_strength', 'cause', 'close', 'cointegrated_pairs', 'confidence', 'created_at', 'daily', 'data_period', 'edge_count', 'effect', 'ffill', 'has_alpha_factor', 'has_graph', 'high', 'iqr', 'key_factors', 'lag', 'lag_structure', 'lightblue', 'low', 'max_lag', 'min_lag', 'nan', 'none', 'occurrence_freq', 'open', 'open_interest', 'params', 'reasoning', 'signal_type', 'stability_score', 'stable_edges', 'stable_edges_count', 'stationary_vars', 'target_variable', 'tick_500ms', 'trading_suggestions', 'turnover', 'volume', 'zscore', '| 变量 | 滞后阶数 |', '|------|----------|']

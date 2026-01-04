@@ -1,0 +1,4 @@
+# file: C:\Users\Administrator\future\src\vbt_backtest\multi_timeframe\types.py
+# hypothesis_version: 6.148.8
+
+[240, 1440, 10080, '15min', '1d', '1h', '1min', '1w', '30min', '4h', '5min', 'completed', 'in_progress', 'strict', 'warning']

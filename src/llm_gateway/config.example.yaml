@@ -1,0 +1,276 @@
+# =============================================================================
+# LiteLLM Gateway 配置文件示例
+# =============================================================================
+# 
+# 复制此文件为 config.yaml 并根据需要修改配置。
+# 
+# 环境变量支持：
+#   - 使用 ${VAR_NAME} 引用环境变量
+#   - 使用 ${VAR_NAME:default} 设置默认值
+#   - 敏感信息（如 API 密钥）建议使用环境变量
+#
+# 环境变量覆盖：
+#   - LLM_GATEWAY_HOST: 覆盖 host
+#   - LLM_GATEWAY_PORT: 覆盖 port
+#   - LLM_GATEWAY_DB_PATH: 覆盖 db_path
+#   - LLM_GATEWAY_LOG_LEVEL: 覆盖 log_level
+#   - LLM_GATEWAY_PROXY_HOST: 覆盖 proxy.host
+#   - LLM_GATEWAY_PROXY_PORT: 覆盖 proxy.port
+#   - LLM_GATEWAY_PROXY_ENABLED: 覆盖 proxy.enabled
+#   - LLM_GATEWAY_BACKEND_{NAME}_API_KEY: 覆盖指定后端的 api_key
+#
+# =============================================================================
+
+# -----------------------------------------------------------------------------
+# 服务器配置
+# -----------------------------------------------------------------------------
+
+# 监听地址
+host: "0.0.0.0"
+
+# 监听端口
+port: 8000
+
+# 数据库路径（SQLite）
+db_path: "gateway.db"
+
+# 日志级别: DEBUG, INFO, WARNING, ERROR, CRITICAL
+log_level: "INFO"
+
+# -----------------------------------------------------------------------------
+# 后端配置
+# -----------------------------------------------------------------------------
+# 
+# 支持的 provider:
+#   - openai: OpenAI API
+#   - anthropic: Anthropic API
+#   - deepseek: DeepSeek API
+#   - azure: Azure OpenAI
+#   - 其他 OpenAI 兼容的 API
+#
+# 每个后端需要配置:
+#   - name: 后端名称（唯一标识）
+#   - provider: 提供商类型
+#   - api_key: API 密钥（建议使用环境变量）
+#   - api_base: API 基础 URL（可选，使用默认值）
+#   - models: 支持的模型列表
+#   - weight: 负载均衡权重（默认 1）
+#   - enabled: 是否启用（默认 true）
+#   - proxy: 后端专用代理配置（可选）
+#
+# -----------------------------------------------------------------------------
+
+backends:
+  # DeepSeek 后端示例
+  - name: "deepseek"
+    provider: "deepseek"
+    api_key: "${DEEPSEEK_API_KEY}"
+    api_base: "https://api.deepseek.com/v1"
+    models:
+      - "deepseek-chat"
+      - "deepseek-coder"
+    weight: 1
+    enabled: true
+
+  # OpenAI 后端示例
+  - name: "openai"
+    provider: "openai"
+    api_key: "${OPENAI_API_KEY}"
+    # api_base: "https://api.openai.com/v1"  # 默认值
+    models:
+      - "gpt-4"
+      - "gpt-4-turbo"
+      - "gpt-3.5-turbo"
+    weight: 1
+    enabled: true
+
+  # Anthropic 后端示例
+  - name: "anthropic"
+    provider: "anthropic"
+    api_key: "${ANTHROPIC_API_KEY}"
+    # api_base: "https://api.anthropic.com/v1"  # 默认值
+    models:
+      - "claude-3-opus-20240229"
+      - "claude-3-sonnet-20240229"
+      - "claude-3-haiku-20240307"
+    weight: 1
+    enabled: true
+
+  # Google Gemini 后端示例
+  - name: "gemini"
+    provider: "gemini"
+    api_key: "${GOOGLE_API_KEY}"
+    api_base: "https://generativelanguage.googleapis.com/v1beta"
+    models:
+      - "gemini-2.0-flash"
+      - "gemini-2.0-flash-lite"
+      - "gemini-1.5-pro"
+      - "gemini-1.5-flash"
+      - "gemini-1.5-flash-8b"
+    weight: 1
+    enabled: true
+
+  # Google Gemini (OpenAI 兼容接口) 示例
+  # 使用 OpenAI 兼容的 API 格式访问 Gemini
+  - name: "gemini-openai"
+    provider: "openai"
+    api_key: "${GOOGLE_API_KEY}"
+    api_base: "https://generativelanguage.googleapis.com/v1beta/openai"
+    models:
+      - "gemini-2.0-flash"
+      - "gemini-1.5-pro"
+      - "gemini-1.5-flash"
+    weight: 1
+    enabled: false  # 与原生 gemini 后端二选一
+
+  # 本地模型示例（如 Ollama、vLLM）
+  # - name: "local"
+  #   provider: "openai"  # 使用 OpenAI 兼容接口
+  #   api_key: "not-needed"
+  #   api_base: "http://localhost:11434/v1"
+  #   models:
+  #     - "llama2"
+  #     - "codellama"
+  #   weight: 1
+  #   enabled: true
+
+  # Azure OpenAI 示例
+  # - name: "azure"
+  #   provider: "azure"
+  #   api_key: "${AZURE_OPENAI_API_KEY}"
+  #   api_base: "https://your-resource.openai.azure.com"
+  #   models:
+  #     - "gpt-4"
+  #   weight: 1
+  #   enabled: true
+
+# -----------------------------------------------------------------------------
+# 模型别名配置
+# -----------------------------------------------------------------------------
+#
+# 允许使用自定义名称访问模型，便于切换后端而不修改客户端代码。
+#
+# 配置项:
+#   - alias: 别名（客户端使用的名称）
+#   - target_model: 目标模型名称
+#   - target_backend: 目标后端名称
+#
+# -----------------------------------------------------------------------------
+
+model_aliases:
+  # 将 gpt-4 请求路由到 DeepSeek
+  - alias: "gpt-4"
+    target_model: "deepseek-chat"
+    target_backend: "deepseek"
+
+  # 将 claude-3 请求路由到 Anthropic
+  - alias: "claude-3"
+    target_model: "claude-3-sonnet-20240229"
+    target_backend: "anthropic"
+
+  # 自定义别名
+  - alias: "default"
+    target_model: "deepseek-chat"
+    target_backend: "deepseek"
+
+# -----------------------------------------------------------------------------
+# 负载均衡配置
+# -----------------------------------------------------------------------------
+#
+# 策略:
+#   - round_robin: 轮询（默认）
+#   - least_connections: 最少连接
+#   - random: 随机
+#
+# -----------------------------------------------------------------------------
+
+load_balance_strategy: "round_robin"
+
+# -----------------------------------------------------------------------------
+# 默认速率限制配置
+# -----------------------------------------------------------------------------
+#
+# 适用于未设置自定义限制的 API 密钥。
+# 可以为每个 API 密钥设置不同的限制。
+#
+# -----------------------------------------------------------------------------
+
+default_rate_limits:
+  # 每分钟请求数限制
+  requests_per_minute: 60
+  
+  # 每天请求数限制
+  requests_per_day: 10000
+  
+  # 每分钟 token 数限制
+  tokens_per_minute: 100000
+  
+  # 每天 token 数限制
+  tokens_per_day: 1000000
+
+# -----------------------------------------------------------------------------
+# 代理配置
+# -----------------------------------------------------------------------------
+#
+# 全局代理配置，适用于所有后端（除非后端有专用代理配置）。
+#
+# 支持的代理类型:
+#   - socks5: SOCKS5 代理（默认）
+#   - http: HTTP 代理
+#   - https: HTTPS 代理
+#
+# 也可以通过环境变量配置:
+#   - HTTPS_PROXY
+#   - ALL_PROXY
+#
+# -----------------------------------------------------------------------------
+
+proxy:
+  # 是否启用代理
+  enabled: false
+  
+  # 代理类型: socks5, http, https
+  type: "socks5"
+  
+  # 代理服务器地址
+  host: "127.0.0.1"
+  
+  # 代理服务器端口
+  port: 1080
+  
+  # 代理认证（可选）
+  # username: "${PROXY_USERNAME}"
+  # password: "${PROXY_PASSWORD}"
+
+# =============================================================================
+# 高级配置示例
+# =============================================================================
+
+# 后端专用代理配置示例
+# backends:
+#   - name: "openai-via-proxy"
+#     provider: "openai"
+#     api_key: "${OPENAI_API_KEY}"
+#     models:
+#       - "gpt-4"
+#     proxy:
+#       enabled: true
+#       type: "socks5"
+#       host: "proxy.example.com"
+#       port: 1080
+
+# 多后端负载均衡示例（同一模型多个后端）
+# backends:
+#   - name: "deepseek-1"
+#     provider: "deepseek"
+#     api_key: "${DEEPSEEK_API_KEY_1}"
+#     models:
+#       - "deepseek-chat"
+#     weight: 2  # 权重更高，接收更多请求
+#
+#   - name: "deepseek-2"
+#     provider: "deepseek"
+#     api_key: "${DEEPSEEK_API_KEY_2}"
+#     models:
+#       - "deepseek-chat"
+#     weight: 1

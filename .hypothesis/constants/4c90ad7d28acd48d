@@ -1,0 +1,4 @@
+# file: D:\BaiduNetdiskDownload\future111\src\vbt_backtest\causal\report.py
+# hypothesis_version: 6.148.8
+
+[0.0, 0.1, 0.5, 0.9, 1.0, 1.5, ' - |', ' |', ' | ', '*无因果强度矩阵数据*', '---', '2. 置信度（0-1）', '3. 推理依据', '4. 关键因子列表', 'LLM生成的交易建议', 'confidence', 'extract', 'key_factors', 'long', 'neutral', 'reasoning', 'short', 'signal_type', '|', '| 原因 \\ 结果 |', '未发现指向目标变量的稳定因果关系', '正负向因果强度相近，信号不明确', '稳定因果关系:', '请基于以下因果分析结果生成交易建议：', '请提供：', '；']

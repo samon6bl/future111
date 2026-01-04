@@ -1,0 +1,4 @@
+# file: D:\BaiduNetdiskDownload\future111\src\llm_gateway\config.py
+# hypothesis_version: 6.148.8
+
+[1080, 8000, 10000, 65535, 100000, 1000000, '${', '.', '0.0.0.0', '1', '127.0.0.1', 'CRITICAL', 'ConfigManager', 'DB_PATH', 'DEBUG', 'ERROR', 'HOST', 'INFO', 'LLM_GATEWAY_', 'LOG_LEVEL', 'PORT', 'PROXY_ENABLED', 'PROXY_HOST', 'PROXY_PORT', 'WARNING', 'alias', 'api_base', 'api_key', 'backends', 'db_path', 'default_rate_limits', 'enabled', 'gateway.db', 'host', 'log_level', 'model_aliases', 'models', 'name', 'on', 'password', 'port', 'provider', 'proxy', 'proxy.enabled', 'proxy.host', 'proxy.port', 'r', 'requests_per_day', 'requests_per_minute', 'round_robin', 'socks5', 'target_backend', 'target_model', 'tokens_per_day', 'tokens_per_minute', 'true', 'type', 'username', 'utf-8', 'weight', 'yes']

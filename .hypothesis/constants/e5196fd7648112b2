@@ -1,0 +1,4 @@
+# file: C:\Users\Administrator\future\src\factor_management\storage\export_import.py
+# hypothesis_version: 6.148.8
+
+[0.0, '1.0', 'DELETE FROM factors', 'backtest_record_id', 'backtest_records', 'categories', 'category_id', 'content', 'created_at', 'data_requirements', 'description', 'documents', 'draft', 'exported_at', 'factor_id', 'factors', 'file_path', 'file_type', 'filename', 'formula', 'id', 'max_drawdown', 'merge', 'metadata', 'name', 'notes', 'parameters', 'params', 'parent_id', 'positive_ratio', 'r', 'rank_ic_ir', 'rank_ic_mean', 'rank_ic_std', 'replace', 'sharpe_ratio', 'status', 'tags', 'total_return', 'trade_count', 'updated_at', 'utf-8', 'version', 'w', 'win_rate']

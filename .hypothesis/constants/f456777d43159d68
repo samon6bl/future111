@@ -1,0 +1,4 @@
+# file: D:\BaiduNetdiskDownload\future111\src\llm_gateway\routers\openai.py
+# hypothesis_version: 6.148.8
+
+[400, 401, 404, 429, 500, 502, 1000, '/chat/completions', '/completions', '/models', '/models/{model_id}', '/v1', 'Cache-Control', 'Connection', 'OpenAI', 'X-Accel-Buffering', 'backend_error', 'code', 'data: [DONE]\n\n', 'error', 'internal_error', 'keep-alive', 'message', 'model', 'model_not_found', 'no', 'no-cache', 'organization', 'proxy_error', 'rate_limiter', 'server_error', 'text/event-stream', 'type', 'usage_tracker']

@@ -1,0 +1,4 @@
+# file: D:\BaiduNetdiskDownload\future111\src\llm_gateway\auth.py
+# hypothesis_version: 6.148.8
+
+['*', 'created_at', 'enabled', 'enabled = ?', 'key_hash', 'key_id', 'last_used_at', 'name', 'name = ?', 'permissions', 'permissions = ?', 'requests_per_day', 'requests_per_day = ?', 'requests_per_minute', 'sk-gw-', 'tokens_per_day', 'tokens_per_day = ?', 'tokens_per_minute']

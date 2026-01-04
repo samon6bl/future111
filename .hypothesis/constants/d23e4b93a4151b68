@@ -1,0 +1,4 @@
+# file: D:\BaiduNetdiskDownload\future111\src\playwright_mcp\browser_pool.py
+# hypothesis_version: 6.148.8
+
+[1080, 1920, './browser_profiles', 'busy_instances', 'current_instances', 'headless', 'height', 'idle_instances', 'max_instances', 'proxy', 'queue_size', 'server', 'total_acquired', 'total_released', 'total_restarts', 'width']

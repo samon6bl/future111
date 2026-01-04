@@ -1,0 +1,4 @@
+# file: D:\BaiduNetdiskDownload\future111\src\llm_gateway\schemas.py
+# hypothesis_version: 6.148.8
+
+[-2.0, 0.0, 1.0, 2.0, '*', '0.1.0', 'assistant', 'chat.completion', 'degraded', 'error', 'function', 'healthy', 'image', 'json_object', 'list', 'message', 'model', 'organization', 'system', 'text', 'text_completion', 'tool', 'tool_result', 'tool_use', 'unhealthy', 'user']

@@ -1,0 +1,4 @@
+# file: C:\Users\Administrator\future\src\factor_management\managers\__init__.py
+# hypothesis_version: 6.148.8
+
+['CategoryManager', 'DocumentManager', 'FactorManager', 'FactorNotFoundError', 'FileStorageError']
